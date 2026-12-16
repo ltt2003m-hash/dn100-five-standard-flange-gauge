@@ -1,0 +1,3 @@
+Item,Part Name,Material Option A (Laser Cut),Material Option B (3D Print),Dimensions (mm),Qty,Source File,Notes
+1,DN100 Five-Standard Flange Comparison Gauge Plate,304 Stainless Steel Sheet (2.0-3.0mm) or Acrylic (4.0mm),PETG / PLA (4.0mm thick, 40% infill),OD 240 x Bore 115 x T 3-4,1,cad/dn100_five_standard_flange_gauge.dxf,Laser cut outer/bore/holes and etch standard OD & BCD circles
+2,Laser-Etched / Printed Scale Overlay (Optional),Direct fiber-laser marking on SS304,1:1 Paper / Vinyl template laminated to plate,260 x 260,1,cad/dn100_five_standard_flange_gauge.svg,Marks JIS 10K / HG/T·EN·GOST PN16 / ANSI Class 150 rings
