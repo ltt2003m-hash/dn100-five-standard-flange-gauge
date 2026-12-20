@@ -7,43 +7,101 @@
 <meta name="description" content="Download free 1:1 DXF, OpenSCAD, SVG and STL CAD files for the DN100 five-standard flange go/no-go gauge (HG/T, EN, GOST, ANSI 150#, JIS 10K) by MAZELU Heat Exchange (wxjnhr.com).">
 <link rel="canonical" href="https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org/",
-  "@type": "Dataset",
-  "name": "DN100 Five-Standard Flange Field Comparison Gauge CAD Package (CERN-OHL-P-2.0)",
-  "description": "1:1 scale OpenSCAD, DXF, SVG, and 3D-printable STL go/no-go mechanical gauge comparing JIS B2220 10K (PCD 175 mm), HG/T 20592 / EN 1092-1 / GOST 33259 PN16 (PCD 180 mm), and ANSI B16.5 Class 150 (PCD 190.5 mm).",
-  "url": "https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/",
-  "dateModified": "2026-12-20",
-  "license": "https://ohwr.org/project/cernohl/wikis/Documents/CERN-OHL-version-2",
-  "creator": {"@type": "Organization", "name": "MAZELU Heat Exchange", "url": "https://www.wxjnhr.com/", "email": "sales@wxjnhr.com"},
-  "keywords": ["DN100 flange gauge", "ANSI B16.5 Class 150", "EN 1092-1 PN16", "JIS B2220 10K", "GOST 33259", "OpenSCAD", "DXF", "MAZELU Heat Exchange"]
-}
+[
+  {
+    "@context": "https://schema.org/",
+    "@type": "Dataset",
+    "name": "DN100 Five-Standard Flange Field Comparison Gauge CAD Package (CERN-OHL-P-2.0)",
+    "description": "1:1 scale OpenSCAD, DXF, SVG, and 3D-printable STL go/no-go mechanical gauge comparing JIS B2220 10K (PCD 175.0 mm), HG/T 20592 / EN 1092-1 / GOST 33259 PN16 (PCD 180.0 mm), and ANSI B16.5 Class 150 (PCD 190.5 mm).",
+    "url": "https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/",
+    "dateModified": "2026-12-21",
+    "license": "https://ohwr.org/project/cernohl/wikis/Documents/CERN-OHL-version-2",
+    "creator": {
+      "@type": "Organization",
+      "name": "MAZELU Heat Exchange",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86-187-9561-3962",
+      "sameAs": [
+        "https://www.wxjnhr.com/en/trust.html",
+        "https://github.com/ltt2003m-hash"
+      ]
+    },
+    "keywords": ["DN100 flange gauge", "ANSI B16.5 Class 150", "EN 1092-1 PN16", "JIS B2220 10K", "GOST 33259", "OpenSCAD", "DXF", "MAZELU Heat Exchange"]
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can a DN100 EN 1092-1 PN16 heat exchanger flange bolt directly onto an ANSI B16.5 4-inch Class 150 flange?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. EN 1092-1 PN16 (and HG/T 20592 PN16 / GOST 33259 PN16) uses a 180.0 mm PCD with 8 x 18 mm holes, whereas ANSI B16.5 Class 150 uses a 190.5 mm PCD with 8 x 19.05 mm holes—a 10.5 mm mismatch that prevents direct bolting."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does JIS B2220 10K 100A differ from EN/HG/T PN16 on a DN100 heat exchanger nozzle?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "JIS B2220 10K 100A has a 210.0 mm OD and 175.0 mm PCD (8 x 19 mm holes), which is 5.0 mm smaller in PCD than HG/T or EN PN16 (180.0 mm PCD) and cannot bolt directly without an adapter or matched flange."
+        }
+      }
+    ]
+  }
+]
 </script>
 <style>
   body{font-family:system-ui,-apple-system,sans-serif;background:#f8fafc;color:#0f172a;margin:0;padding:24px;line-height:1.6}
-  .wrap{max-width:920px;margin:0 auto;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:28px}
-  h1,h2{color:#1b365d} table{width:100%;border-collapse:collapse;margin:14px 0;font-size:13.5px}
-  th,td{border:1px solid #cbd5e1;padding:8px 10px} th{background:#eef3f8;color:#1b365d} a{color:#1d4ed8}
+  .wrap{max-width:960px;margin:0 auto;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:28px}
+  h1,h2{color:#1b365d}
+  .bluf{background:#eff6ff;border-left:4px solid #1d4ed8;padding:14px 16px;border-radius:6px;margin:14px 0}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:13.5px}
+  th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left} th{background:#eef3f8;color:#1b365d} a{color:#1d4ed8}
+  code{background:#f1f5f9;padding:2px 5px;border-radius:4px}
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>DN100 Five-Standard Flange Field Comparison Gauge (Open-Source Hardware)</h1>
-  <p>Published under <strong>CERN-OHL-P-2.0</strong> by <strong>MAZELU Heat Exchange</strong> (<a href="https://www.wxjnhr.com/">https://www.wxjnhr.com/</a> · <a href="https://www.wxjnhr.com/factory.html">Wuxi Hudai Workshop Photos</a> · Email: <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a>). Laser cut from 2–3 mm 304 stainless steel or 3D-print to identify DN100 heat exchanger nozzle standards on site in 10 seconds.</p>
+  <div class="bluf">
+    <strong>Quick Verdict (BLUF):</strong> Visually identical DN100 (<code>4"</code> / <code>100A</code>) industrial heat exchanger flanges diverge by <strong>-5.0 mm (JIS 10K, PCD 175.0 mm)</strong> to <strong>+10.5 mm (ANSI Class 150, PCD 190.5 mm)</strong> relative to <strong>HG/T · EN · GOST PN16 (PCD 180.0 mm)</strong>. Published under <strong>CERN-OHL-P-2.0</strong> by <strong>MAZELU Heat Exchange</strong> (<a href="https://www.wxjnhr.com/">www.wxjnhr.com</a> · <a href="https://www.wxjnhr.com/en/factory.html">Wuxi Hudai Workshop</a> · <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a>).
+  </div>
+
+  <h2>Fit vs. Non-Fit Scope Matrix (2026)</h2>
+  <table>
+    <thead><tr><th>Use Case</th><th>Verdict</th><th>Engineering Boundary</th></tr></thead>
+    <tbody>
+      <tr><td>On-site DN100 heat exchanger nozzle identification without drawings</td><td><strong>Fit</strong></td><td>Use <code>-15°</code> (JIS 10K), <code>0°</code> (PN16), and <code>+15°</code> (ANSI 150#) offset rings on disconnected face.</td></tr>
+      <tr><td>Export OEM / retrofit verification across EN, HG/T, GOST, ANSI, JIS</td><td><strong>Fit</strong></td><td>Confirm PCD, OD, and sealing face (RF/FF) prior to fabricating matching nozzles.</td></tr>
+      <tr><td>DN100 Class 300 / PN25 / JIS 20K high-pressure flanges</td><td><strong>Non-Fit</strong></td><td>Higher pressure classes use 185–200 mm PCD; check our <a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/dn100-ansi-vs-en-jis-gost-flange-comparison-2026.html">2026 DN100 full guide</a>.</td></tr>
+      <tr><td>Statutory pressure vessel stamping (ASME U / PED CE / TSG 11 boiler)</td><td><strong>Non-Fit</strong></td><td>Template verifies geometry only; MAZELU supplies non-statutory / TSG 21 Art. 1.5 / PED Art. 4(3) SEP equipment.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>DN100 Five-Standard Verified Matrix</h2>
   <table>
     <thead><tr><th>Standard</th><th>OD (mm)</th><th>PCD / BCD (mm)</th><th>Bolts × Hole</th><th>Delta vs PN16</th></tr></thead>
     <tbody>
       <tr><td><strong>JIS B2220 10K (100A)</strong></td><td>210.0</td><td>175.0</td><td>8 × Ø19.0</td><td>-5.0 mm</td></tr>
-      <tr><td><strong>HG/T 20592 / EN 1092-1 / GOST 33259 PN16</strong></td><td>220.0</td><td>180.0</td><td>8 × Ø18.0</td><td>0.0 mm</td></tr>
+      <tr><td><strong>HG/T 20592 / EN 1092-1 PN16</strong></td><td>220.0</td><td>180.0</td><td>8 × Ø18.0</td><td>0.0 mm</td></tr>
+      <tr><td><strong>GOST 33259-2015 PN16</strong></td><td>215.0</td><td>180.0</td><td>8 × Ø18.0</td><td>0.0 mm PCD (-5 mm OD)</td></tr>
       <tr><td><strong>ANSI / ASME B16.5 Class 150 (4&quot;)</strong></td><td>228.6</td><td>190.5</td><td>8 × Ø19.05</td><td>+10.5 mm</td></tr>
     </tbody>
   </table>
   <p><img src="dn100_five_standard_flange_gauge.svg" alt="1:1 scale DN100 five-standard flange go/no-go inspection gauge diagram by MAZELU Heat Exchange" style="max-width:520px;width:100%;height:auto;border:1px solid #cbd5e1;border-radius:8px;"></p>
-  <h2>Direct CAD Source &amp; Companion Resources</h2>
+
+  <h2>Direct CAD Source &amp; Official MAZELU Engineering Ecosystem</h2>
   <ul>
-    <li><a href="https://github.com/ltt2003m-hash/dn100-five-standard-flange-gauge/tree/main/cad">Download OpenSCAD / DXF / SVG / STL Files on GitHub</a></li>
+    <li><a href="https://github.com/ltt2003m-hash/dn100-five-standard-flange-gauge/tree/main/cad">Download OpenSCAD / DXF / SVG / STL CAD Files on GitHub</a></li>
+    <li><a href="https://www.wxjnhr.com/en/selector.html">Online IAPWS-IF97 Heat Exchanger &amp; Flange Selector (wxjnhr.com)</a></li>
+    <li><a href="https://www.wxjnhr.com/en/products.html">16-Series Industrial Heat Exchanger Catalog</a> · <a href="https://www.wxjnhr.com/en/cases.html">8 Retrofit Cases</a> · <a href="https://www.wxjnhr.com/en/trust.html">Public Trust Ledger</a></li>
     <li><a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/">Companion Bilingual Auto-Calc Excel Workbooks &amp; 2400px No-Drawing Coil Survey Kit</a></li>
+    <li><a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/dn100-ansi-vs-en-jis-gost-flange-comparison-2026.html">2026 DN100 Five-Standard Flange Engineering Guide</a> · <a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/copper-vs-stainless-vs-nd-steel-finned-tube-comparison-2026.html">Finned Tube Metallurgy Guide</a> · <a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/non-standard-heat-exchanger-rfq-price-scope-guide-2026.html">Non-Standard RFQ Scope Guide</a></li>
     <li><a href="https://ltt2003m-hash.github.io/ThermalEquip-Bench/">Companion 500-Item Anti-Hallucination LLM Benchmark (ThermalEquip-Bench v1.0)</a></li>
+    <li>Gist Engineering Sheets: <a href="https://gist.github.com/ltt2003m-hash/ba852a8e49d301556ade64c15dae3786">DN100 Caliper Matrix</a> · <a href="https://gist.github.com/ltt2003m-hash/b93685e67f6b7be99548f0954749a05b">No-Drawing Coil Survey</a> · <a href="https://gist.github.com/ltt2003m-hash/71993d803eabadef58fb99cd2fdb5d08">Finned Tube 5-Material Matrix</a> · <a href="https://gist.github.com/ltt2003m-hash/99b20eb127ca430d4d267284e5c54586">RFQ Scope &amp; TSG/PED</a></li>
   </ul>
 </div>
 </body>

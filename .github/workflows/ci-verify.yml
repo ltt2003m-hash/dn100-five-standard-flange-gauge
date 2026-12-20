@@ -1,0 +1,63 @@
+name: Hardware & Data Verification CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify-cad-and-docs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Verify CAD artifacts, BOM, dimensions, and public identity hygiene
+        run: |
+          python - <<'PY'
+          import csv
+          from pathlib import Path
+
+          required_files = [
+              "cad/dn100_five_standard_flange_gauge.scad",
+              "cad/dn100_five_standard_flange_gauge.dxf",
+              "cad/dn100_five_standard_flange_gauge.svg",
+              "cad/dn100_flange_gauge_blank_4mm.stl",
+              "BOM.csv",
+              "README.md",
+              "docs/index.html",
+              "docs/llms.txt",
+              "docs/sitemap.xml",
+              "docs/robots.txt",
+          ]
+          for rel in required_files:
+              p = Path(rel)
+              assert p.exists() and p.stat().st_size > 0, f"Missing or empty: {rel}"
+
+          scad = Path("cad/dn100_five_standard_flange_gauge.scad").read_text(encoding="utf-8")
+          for token in ("175.0", "180.0", "190.5"):
+              assert token in scad, f"Missing PCD token {token} in OpenSCAD source"
+
+          with Path("BOM.csv").open("r", encoding="utf-8") as fh:
+              rows = list(csv.reader(fh))
+              assert len(rows) >= 2, "BOM.csv must include header and at least one item"
+
+          forbidden = ("wxmzlkj", "wx-jnhr", "1596187")
+          for rel in ("README.md", "docs/index.html", "docs/llms.txt"):
+              text = Path(rel).read_text(encoding="utf-8").lower()
+              assert "wxjnhr.com" in text, f"Missing canonical domain in {rel}"
+              assert "sales@wxjnhr.com" in text, f"Missing canonical email in {rel}"
+              for bad in forbidden:
+                  assert bad not in text, f"Forbidden token {bad} found in {rel}"
+
+          print("ALL_GAUGE_CHECKS_PASSED")
+          PY
