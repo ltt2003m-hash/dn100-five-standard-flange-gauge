@@ -1,0 +1,4 @@
+# DN100 Five-Standard Flange Gauge — Open-Source Hardware (MAZELU Heat Exchange)
+- Portal: https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/
+- Main Website: https://www.wxjnhr.com/ | Email: sales@wxjnhr.com
+- CAD Source: OpenSCAD / DXF / SVG / STL (CERN-OHL-P-2.0) comparing JIS 10K (PCD 175 mm), HG/T·EN·GOST PN16 (PCD 180 mm), and ANSI Class 150 (PCD 190.5 mm).

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260mm" height="260mm" viewBox="-130 -130 260 260">
+  <title>MAZELU DN100 Five-Standard Flange Field Comparison Gauge (1:1 mm)</title>
+  <rect x="-130" y="-130" width="260" height="260" fill="#ffffff"/>
+  <!-- Center bore reference (DN100 nominal pipe OD 114.3mm -> inner gauge cutout R=57.5mm) -->
+  <circle cx="0" cy="0" r="120" fill="#f8fafc" stroke="#0f172a" stroke-width="0.6"/>
+  <circle cx="0" cy="0" r="57.5" fill="#ffffff" stroke="#0f172a" stroke-width="0.6"/>
+  <line x1="-125" y1="0" x2="125" y2="0" stroke="#94a3b8" stroke-width="0.25" stroke-dasharray="2,2"/>
+  <line x1="0" y1="-125" x2="0" y2="125" stroke="#94a3b8" stroke-width="0.25" stroke-dasharray="2,2"/>
+  <!-- JIS_B2220_10K: OD=210.0mm, BCD=175.0mm, 8xD19.0mm -->
+  <circle cx="0" cy="0" r="105.00" fill="none" stroke="#0f766e" stroke-width="0.4" stroke-dasharray="3,1.5"/>
+  <circle cx="0" cy="0" r="87.50" fill="none" stroke="#0f766e" stroke-width="0.35" stroke-dasharray="1.5,1.5"/>
+  <circle cx="86.75" cy="11.42" r="9.50" fill="#ffffff" stroke="#0f766e" stroke-width="0.5"/>
+  <circle cx="53.27" cy="69.42" r="9.50" fill="#ffffff" stroke="#0f766e" stroke-width="0.5"/>
+  <circle cx="-11.42" cy="86.75" r="9.50" fill="#ffffff" stroke="#0f766e" stroke-width="0.5"/>
+  <circle cx="-69.42" cy="53.27" r="9.50" fill="#ffffff" stroke="#0f766e" stroke-width="0.5"/>
+  <circle cx="-86.75" cy="-11.42" r="9.50" fill="#ffffff" stroke="#0f766e" stroke-width="0.5"/>
+  <circle cx="-53.27" cy="-69.42" r="9.50" fill="#ffffff" stroke="#0f766e" stroke-width="0.5"/>
+  <circle cx="11.42" cy="-86.75" r="9.50" fill="#ffffff" stroke="#0f766e" stroke-width="0.5"/>
+  <circle cx="69.42" cy="-53.27" r="9.50" fill="#ffffff" stroke="#0f766e" stroke-width="0.5"/>
+  <!-- HGT_EN_GOST_PN16: OD=220.0mm, BCD=180.0mm, 8xD18.0mm -->
+  <circle cx="0" cy="0" r="110.00" fill="none" stroke="#1d4ed8" stroke-width="0.4" stroke-dasharray="3,1.5"/>
+  <circle cx="0" cy="0" r="90.00" fill="none" stroke="#1d4ed8" stroke-width="0.35" stroke-dasharray="1.5,1.5"/>
+  <circle cx="83.15" cy="34.44" r="9.00" fill="#ffffff" stroke="#1d4ed8" stroke-width="0.5"/>
+  <circle cx="34.44" cy="83.15" r="9.00" fill="#ffffff" stroke="#1d4ed8" stroke-width="0.5"/>
+  <circle cx="-34.44" cy="83.15" r="9.00" fill="#ffffff" stroke="#1d4ed8" stroke-width="0.5"/>
+  <circle cx="-83.15" cy="34.44" r="9.00" fill="#ffffff" stroke="#1d4ed8" stroke-width="0.5"/>
+  <circle cx="-83.15" cy="-34.44" r="9.00" fill="#ffffff" stroke="#1d4ed8" stroke-width="0.5"/>
+  <circle cx="-34.44" cy="-83.15" r="9.00" fill="#ffffff" stroke="#1d4ed8" stroke-width="0.5"/>
+  <circle cx="34.44" cy="-83.15" r="9.00" fill="#ffffff" stroke="#1d4ed8" stroke-width="0.5"/>
+  <circle cx="83.15" cy="-34.44" r="9.00" fill="#ffffff" stroke="#1d4ed8" stroke-width="0.5"/>
+  <!-- ANSI_B16_5_CL150: OD=228.6mm, BCD=190.5mm, 8xD19.05mm -->
+  <circle cx="0" cy="0" r="114.30" fill="none" stroke="#b45309" stroke-width="0.4" stroke-dasharray="3,1.5"/>
+  <circle cx="0" cy="0" r="95.25" fill="none" stroke="#b45309" stroke-width="0.35" stroke-dasharray="1.5,1.5"/>
+  <circle cx="75.57" cy="57.98" r="9.53" fill="#ffffff" stroke="#b45309" stroke-width="0.5"/>
+  <circle cx="12.43" cy="94.44" r="9.53" fill="#ffffff" stroke="#b45309" stroke-width="0.5"/>
+  <circle cx="-57.98" cy="75.57" r="9.53" fill="#ffffff" stroke="#b45309" stroke-width="0.5"/>
+  <circle cx="-94.44" cy="12.43" r="9.53" fill="#ffffff" stroke="#b45309" stroke-width="0.5"/>
+  <circle cx="-75.57" cy="-57.98" r="9.53" fill="#ffffff" stroke="#b45309" stroke-width="0.5"/>
+  <circle cx="-12.43" cy="-94.44" r="9.53" fill="#ffffff" stroke="#b45309" stroke-width="0.5"/>
+  <circle cx="57.98" cy="-75.57" r="9.53" fill="#ffffff" stroke="#b45309" stroke-width="0.5"/>
+  <circle cx="94.44" cy="-12.43" r="9.53" fill="#ffffff" stroke="#b45309" stroke-width="0.5"/>
+  <text x="0" y="-122" text-anchor="middle" font-family="sans-serif" font-size="4.2" fill="#0f172a">MAZELU DN100 5-STANDARD FLANGE GAUGE (CERN-OHL-P-2.0) — 1:1 mm</text>
+  <text x="0" y="126" text-anchor="middle" font-family="sans-serif" font-size="3.4" fill="#334155">JIS 10K: OD210/BCD175 | HG/T·EN·GOST PN16: OD220/BCD180 | ANSI CL150: OD228.6/BCD190.5</text>
+</svg>

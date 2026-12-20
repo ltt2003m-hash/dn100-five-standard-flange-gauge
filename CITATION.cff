@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you fabricate or cite the DN100 Five-Standard Flange Field Comparison Gauge, please cite this open-hardware release."
+title: "DN100 Five-Standard Flange Field Comparison Gauge (Open-Source Hardware)"
+type: software
+authors:
+  - name: "MAZELU Heat Exchange Engineering"
+    website: "https://www.wxjnhr.com/"
+    email: "sales@wxjnhr.com"
+repository-code: "https://github.com/ltt2003m-hash/dn100-five-standard-flange-gauge"
+url: "https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/"
+license: CERN-OHL-P-2.0
+version: "1.0.0"
+date-released: "2026-12-20"
