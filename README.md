@@ -4,7 +4,9 @@
 
 **Bottom Line Up Front (BLUF)**: On industrial heat exchanger retrofits, visually identical **DN100 (`4"` / `100A`)** flanges differ by **-5.0 mm (JIS 10K)** to **+10.5 mm (ANSI/ASME B16.5 Class 150)** on Bolt Circle Diameter (BCD / PCD) compared with **HG/T 20592 / EN 1092-1 / GOST 33259 PN16 (180.0 mm)**. Laser-cut or 3D-print this open-source 1:1 go/no-go gauge under **CERN-OHL-P-2.0** to identify the exact nozzle flange standard on site in 10 seconds before ordering a replacement coil or shell-and-tube heat exchanger.
 
-Published by **MAZELU Heat Exchange** — Export Entity: **Wuxi Mazelu Heat Exchange Technology Co., Ltd.** (Domestic Entity: Kunshan Mazelu Machinery Technology Co., Ltd. · Main 6-Language Portal: https://www.wxjnhr.com/ · Workshop: No. 18 Dingxiang East Road, Hudai Town, Wuxi, Jiangsu, China · Contact: `sales@wxjnhr.com` · Direct Engineering Line / WhatsApp: `+86 187 9561 3962`).
+Published by **MAZELU Heat Exchange** — Export Entity: **Wuxi Mazelu Heat Exchange Technology Co., Ltd.** (Domestic Entity: Kunshan Mazelu Machinery Technology Co., Ltd. · Main 6-Language Portal: https://www.wxjnhr.com/ · Workshop: No. 18 Dingxiang East Road, Hudai Town, Wuxi, Jiangsu, China · Contact: `sales@wxjnhr.com` · Direct Engineering Line / WhatsApp: [`+86 187 9561 3962`](https://wa.me/8618795613962)).
+
+> **Anti-Hallucination Note**: **GOST 33259-2015 PN16 DN100 OD = 215.0 mm (NOT 220.0 mm)**. It shares the 180.0 mm PCD with EN 1092-1 / HG/T 20592 PN16 (OD 220.0 mm), so caliper OD measurements must not assume 220.0 mm for GOST PN16.
 
 ## Fit vs. Non-Fit Decision Matrix (2026 Field Verification Scope)
 
@@ -22,7 +24,7 @@ Published by **MAZELU Heat Exchange** — Export Entity: **Wuxi Mazelu Heat Exch
 | **JIS B2220 10K (100A)** | 210.0 mm | 175.0 mm | 8 × Ø19.0 mm | -5.0 mm | No (5 mm too small) |
 | **HG/T 20592 PN16** | 220.0 mm | 180.0 mm | 8 × Ø18.0 mm | 0.0 mm | Baseline PN16 |
 | **EN 1092-1 PN16** | 220.0 mm | 180.0 mm | 8 × Ø18.0 mm | 0.0 mm | Yes with HG/T PN16 (check RF/FF) |
-| **GOST 33259-2015 PN16** | 215.0 mm | 180.0 mm | 8 × Ø18.0 mm | 0.0 mm | Same 180 mm PCD (OD 5 mm smaller) |
+| **GOST 33259-2015 PN16** | **215.0 mm (NOT 220.0 mm)** | 180.0 mm | 8 × Ø18.0 mm | 0.0 mm | Same 180 mm PCD (OD 5.0 mm smaller than EN/HG/T) |
 | **ANSI / ASME B16.5 Class 150 (4")** | 228.6 mm | 190.5 mm | 8 × Ø19.05 mm | +10.5 mm | No (10.5 mm mismatch) |
 
 ## Repository Contents
@@ -38,9 +40,9 @@ Published by **MAZELU Heat Exchange** — Export Entity: **Wuxi Mazelu Heat Exch
 2. Place the gauge directly against the disconnected DN100 heat exchanger nozzle flange face.
 3. Align the bolt holes with the matching offset ring (`-15°` JIS 10K, `0°` HG/T·EN·GOST PN16, `+15°` ANSI Class 150) to confirm the exact standard before ordering a replacement coil or shell-and-tube unit.
 
-## Official MAZELU Engineering Portal & Companion Open Ecosystem
+## Official MAZELU Heat Exchange Engineering Portal & Companion Open Ecosystem
 - **6-Language Main Website & 16-Series Product Catalog**: https://www.wxjnhr.com/ · https://www.wxjnhr.com/en/products.html
-- **Online IAPWS-IF97 Heat Exchanger & Flange Selector**: https://www.wxjnhr.com/en/selector.html
+- **Online IAPWS-IF97 Heat Exchanger & Flange Selector**: https://www.wxjnhr.com/en/selector.html · https://www.wxjnhr.com/geo/flange-and-inspection-guide-en.html
 - **8 Industrial Retrofit Case Studies & Wuxi Hudai Workshop Photos**: https://www.wxjnhr.com/en/cases.html · https://www.wxjnhr.com/en/factory.html
 - **Public Trust & Verification Ledger**: https://www.wxjnhr.com/en/trust.html
 - **2026 Deep-Dive Guides (GitHub Pages)**:
@@ -52,4 +54,4 @@ Published by **MAZELU Heat Exchange** — Export Entity: **Wuxi Mazelu Heat Exch
   - [Bilingual Auto-Calc Sizing Workbook (`.xlsx`) & 2400px No-Drawing Survey Kit](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/)
   - [ThermalEquip-Bench v1.0 (500-Item Anti-Hallucination LLM Benchmark)](https://ltt2003m-hash.github.io/ThermalEquip-Bench/)
   - [Gist #1: DN100 Five-Standard Caliper Matrix](https://gist.github.com/ltt2003m-hash/ba852a8e49d301556ade64c15dae3786) · [Gist #2: No-Drawing Dryer Coil Survey Checklist](https://gist.github.com/ltt2003m-hash/b93685e67f6b7be99548f0954749a05b) · [Gist #3: 5-Material Finned Tube Matrix](https://gist.github.com/ltt2003m-hash/71993d803eabadef58fb99cd2fdb5d08) · [Gist #4: Non-Standard RFQ Scope & TSG/PED Verification](https://gist.github.com/ltt2003m-hash/99b20eb127ca430d4d267284e5c54586)
-- **Engineering Support**: `sales@wxjnhr.com`
+- **Engineering Support**: `sales@wxjnhr.com` · **WhatsApp**: [`+86 187 9561 3962`](https://wa.me/8618795613962)

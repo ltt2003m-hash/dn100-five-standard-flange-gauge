@@ -1,4 +1,4 @@
-// MAZELU DN100 Five-Standard Flange Field Comparison Gauge (Parametric OpenSCAD Source)
+// MAZELU Heat Exchange DN100 Five-Standard Flange Field Comparison Gauge (Parametric OpenSCAD Source)
 // License: CERN Open Hardware Licence Version 2 - Permissive (CERN-OHL-P-2.0)
 // Units: millimeters (mm)
 

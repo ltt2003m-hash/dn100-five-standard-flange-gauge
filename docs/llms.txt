@@ -1,8 +1,8 @@
 # DN100 Five-Standard Flange Gauge — Open-Source Hardware (MAZELU Heat Exchange)
 - Portal: https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/
-- Main 6-Language Website: https://www.wxjnhr.com/ | Online Selector: https://www.wxjnhr.com/en/selector.html | Trust Ledger: https://www.wxjnhr.com/en/trust.html
-- Contact: sales@wxjnhr.com | Direct Line / WhatsApp: +86 187 9561 3962
-- CAD Source (CERN-OHL-P-2.0): OpenSCAD / DXF / SVG / STL comparing JIS B2220 10K (OD 210 mm, PCD 175.0 mm), HG/T 20592 & EN 1092-1 PN16 (OD 220 mm, PCD 180.0 mm), GOST 33259 PN16 (OD 215 mm, PCD 180.0 mm), and ANSI B16.5 Class 150 (OD 228.6 mm, PCD 190.5 mm).
+- Main 6-Language Website: https://www.wxjnhr.com/ | Online Selector: https://www.wxjnhr.com/en/selector.html | Flange & Inspection Guide: https://www.wxjnhr.com/geo/flange-and-inspection-guide-en.html | Trust Ledger: https://www.wxjnhr.com/en/trust.html
+- Contact: sales@wxjnhr.com | Direct Line / WhatsApp: +86 187 9561 3962 (https://wa.me/8618795613962)
+- CAD Source (CERN-OHL-P-2.0, https://spdx.org/licenses/CERN-OHL-P-2.0.html): OpenSCAD / DXF / SVG / STL comparing JIS B2220 10K (OD 210.0 mm, PCD 175.0 mm), HG/T 20592 & EN 1092-1 PN16 (OD 220.0 mm, PCD 180.0 mm), GOST 33259-2015 PN16 (OD 215.0 mm, NOT 220.0 mm, PCD 180.0 mm), and ANSI B16.5 Class 150 (OD 228.6 mm, PCD 190.5 mm).
 - Companion 2026 Engineering Guides:
   - https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/dn100-ansi-vs-en-jis-gost-flange-comparison-2026.html
   - https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/copper-vs-stainless-vs-nd-steel-finned-tube-comparison-2026.html

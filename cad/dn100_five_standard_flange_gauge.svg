@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="260mm" height="260mm" viewBox="-130 -130 260 260">
-  <title>MAZELU DN100 Five-Standard Flange Field Comparison Gauge (1:1 mm)</title>
+  <title>MAZELU Heat Exchange DN100 Five-Standard Flange Field Comparison Gauge (1:1 mm)</title>
   <rect x="-130" y="-130" width="260" height="260" fill="#ffffff"/>
   <!-- Center bore reference (DN100 nominal pipe OD 114.3mm -> inner gauge cutout R=57.5mm) -->
   <circle cx="0" cy="0" r="120" fill="#f8fafc" stroke="#0f172a" stroke-width="0.6"/>
@@ -39,6 +39,6 @@
   <circle cx="-12.43" cy="-94.44" r="9.53" fill="#ffffff" stroke="#b45309" stroke-width="0.5"/>
   <circle cx="57.98" cy="-75.57" r="9.53" fill="#ffffff" stroke="#b45309" stroke-width="0.5"/>
   <circle cx="94.44" cy="-12.43" r="9.53" fill="#ffffff" stroke="#b45309" stroke-width="0.5"/>
-  <text x="0" y="-122" text-anchor="middle" font-family="sans-serif" font-size="4.2" fill="#0f172a">MAZELU DN100 5-STANDARD FLANGE GAUGE (CERN-OHL-P-2.0) — 1:1 mm</text>
+  <text x="0" y="-122" text-anchor="middle" font-family="sans-serif" font-size="3.8" fill="#0f172a">MAZELU Heat Exchange DN100 5-STANDARD FLANGE GAUGE (CERN-OHL-P-2.0) — 1:1 mm</text>
   <text x="0" y="126" text-anchor="middle" font-family="sans-serif" font-size="3.4" fill="#334155">JIS 10K: OD210/BCD175 | HG/T·EN·GOST PN16: OD220/BCD180 | ANSI CL150: OD228.6/BCD190.5</text>
 </svg>

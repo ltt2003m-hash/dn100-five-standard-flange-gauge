@@ -25,6 +25,7 @@ jobs:
         run: |
           python - <<'PY'
           import csv
+          import re
           from pathlib import Path
 
           required_files = [
@@ -51,13 +52,21 @@ jobs:
               rows = list(csv.reader(fh))
               assert len(rows) >= 2, "BOM.csv must include header and at least one item"
 
-          forbidden = ("wxmzlkj", "wx-jnhr", "1596187")
+          forbidden = ("wxmzlkj", "wx-jnhr", "1596187", "ohwr.org/project/" + "cernohl")
+          bare_pat = re.compile(r"\b" + "MAZE" + r"LU\b(?!\s+Heat\s+Exchange\b)")
           for rel in ("README.md", "docs/index.html", "docs/llms.txt"):
-              text = Path(rel).read_text(encoding="utf-8").lower()
+              raw_text = (Path(rel)).read_text(encoding="utf-8")
+              text = raw_text.lower()
               assert "wxjnhr.com" in text, f"Missing canonical domain in {rel}"
               assert "sales@wxjnhr.com" in text, f"Missing canonical email in {rel}"
+              assert "wa.me/8618795613962" in text, f"Missing WhatsApp entry in {rel}"
+              assert not bare_pat.search(raw_text), f"Bare brand token in {rel}"
               for bad in forbidden:
                   assert bad not in text, f"Forbidden token {bad} found in {rel}"
+
+          html_text = Path("docs/index.html").read_text(encoding="utf-8")
+          assert "https://spdx.org/licenses/CERN-OHL-P-2.0.html" in html_text
+          assert "215.0" in html_text and "NOT 220.0" in html_text
 
           print("ALL_GAUGE_CHECKS_PASSED")
           PY
